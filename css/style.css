@@ -1,0 +1,149 @@
+/* Colours and Design Tokens */
+:root {
+    --site-blue: #1F346F;
+    --site-cream: #FEFBF1;
+    --site-beige: #F4ECDD;
+    --site-gold: #E8C66E;
+    --site-card: #FFFCF7;
+
+    --site-spacing: 24px;
+    --site-radius: 8px;
+
+    --bs-primary-base: #1F346F;
+    --bs-primary-bg: #1F346F;
+    --bs-primary-contrast: #FEFBF1;
+}
+
+/* General Styles */
+body {
+    margin: 0;
+    background-color: var(--site-cream);
+    color: var(--site-blue);
+    font-family: Georgia, serif;
+}
+
+.site-container {
+    width: calc(100% - 40px);
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* Navbar */
+.site-navbar {
+    min-height: 136px;
+    background-color: var(--site-blue);
+}
+
+.site-brand {
+    font-family: "Redaction", Georgia, serif;
+    font-weight: bold;
+    font-size: 26px;
+    color: var(--site-cream);
+}
+
+.site-navbar .nav-link {
+    color: var(--site-cream);
+    font-size: 17px;
+    font-family: Georgia, serif;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active {
+    color: var(--site-cream);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.site-nav-body {
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.site-navbar .navbar-nav {
+    gap: 28px;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.saved-status {
+    color: var(--site-cream);
+    font-size: 17px;
+    font-family: redataion, serif;
+}
+
+.theme-button {
+    background: none;
+    border: none;
+    color: var(--site-cream);
+    font-family: Georgia, serif;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.theme-button:hover {
+    color: var(--site-gold);
+}
+
+/* Hero Section */
+.hero-section {
+    padding-top: 40px;
+    padding-bottom: 64px;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+}
+
+.hero-content {
+    padding-left: 24px;
+}
+
+.hero-content h1 {
+    font-family: "Redaction", Georgia, serif;
+    font-weight: bold;
+    font-size: 62px;
+    line-height: 1.1;
+    color: var(--site-blue);
+    margin-bottom: 24px;
+}
+
+.hero-description {
+    font-size: 18px;
+    line-height: 1.65;
+    color: var(--site-blue);
+    margin-bottom: 68px;
+}
+
+.hero-button {
+    font-family: "Redaction", Georgia, serif;
+    display: inline-block;
+    background-color: var(--site-blue);
+    color: var(--site-cream);
+    padding: 20px 42px;
+    border-radius: var(--site-radius);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.hero-button:hover {
+    background-color: #304B87;
+    color: white;
+}
+
+.hero-button:focus-visible,
+.theme-button:focus-visible {
+    outline: 3px solid var(--site-gold);
+    outline-offset: 4px;
+}

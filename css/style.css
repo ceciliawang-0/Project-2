@@ -23,7 +23,7 @@ body {
 }
 
 .site-container {
-    width: calc(100% - 40px);
+    width: 90%;
     max-width: 1280px;
     margin-left: auto;
     margin-right: auto;
@@ -76,7 +76,7 @@ body {
 .saved-status {
     color: var(--site-cream);
     font-size: 17px;
-    font-family: redataion, serif;
+    font-family: "Redaction", Georgia, serif;
 }
 
 .theme-button {
@@ -146,4 +146,107 @@ body {
 .theme-button:focus-visible {
     outline: 3px solid var(--site-gold);
     outline-offset: 4px;
+}
+
+/* About the Exhibition */
+.about-section {
+    background-color: var(--site-beige);
+    padding: 40px 0 52px;
+}
+
+/* Section heading */
+.about-heading {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin-bottom: 32px;
+}
+
+.about-heading h2 {
+    font-family: "Redaction", Georgia, serif;
+    font-size: 26px;
+    font-weight: bold;
+    color: var(--site-blue);
+    margin: 0;
+    text-align: center;
+}
+
+.about-line {
+    flex: 1;
+    height: 2px;
+    background-color: var(--site-gold);
+}
+
+
+
+/* Three-column layout */
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* Individual cards */
+.about-card {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    min-height: 180px;
+    padding: 28px;
+    background-color: var(--site-cream);
+    border-radius: 4px;
+}
+
+.about-accent {
+    width: 2px;
+    min-width: 2px;
+    height: 95px;
+    background-color: var(--site-gold);
+}
+
+.about-card-text h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--site-blue);
+    margin-bottom: 12px;
+}
+
+.about-card-text p {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.5;
+    color: var(--site-blue);
+    margin: 0;
+}
+
+
+/* Explore the Works */
+.artworks-section {
+    background-color: var(--site-cream);
+    padding-top: 64px;
+    padding-bottom: 100px;
+}
+
+.collection-label {
+    color: var(--site-gold);
+    font-family: Georgia, serif;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.artworks-section h2 {
+    font-family: "Redaction", Georgia, serif;
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--site-blue);
+    margin-bottom: 16px;
+}
+
+.collection-description {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: var(--site-blue);
+    margin-bottom: 32px;
 }

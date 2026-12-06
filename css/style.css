@@ -420,3 +420,47 @@ body.dark-mode {
     color: #1F346F;
     border-color: #E8C66E;
 }
+
+
+
+/* Footer */
+.site-footer {
+    background-color: var(--site-blue);
+    padding: 52px 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    gap: 24px;
+}
+
+.footer-brand {
+    font-family: "Redaction", Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--site-cream);
+    text-decoration: none;
+}
+
+.footer-copyright {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    color: var(--site-cream);
+    text-align: center;
+    margin: 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: flex-end;
+    gap: 32px;
+}
+
+.footer-links a {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: var(--site-cream);
+    text-decoration: none;
+}

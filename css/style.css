@@ -518,6 +518,18 @@ body.dark-mode {
     color: var(--site-blue);
 }
 
+/* Read More Button */
+.read-more-button {
+    background-color: var(--site-blue);
+    color: var(--site-cream);
+    font-family: Georgia, serif;
+    font-size: 16px;
+    padding: 12px 24px;
+    border: 1px solid var(--site-blue);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
 
 /* Frequently Asked Questions */
 .faq-section {
@@ -589,4 +601,11 @@ body.dark-mode {
 
 .dark-mode .faq-section .accordion-icon {
     color: #FEFBF1;
+}
+
+/* Read More Button Dark Mode */
+.dark-mode .read-more-button {
+    background-color: #E8C66E;
+    color: #1F346F;
+    border-color: #E8C66E;
 }

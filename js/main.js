@@ -88,3 +88,22 @@ themeBtn.addEventListener("click", () => {
     themeBtn.setAttribute("aria-pressed", goDark);
 });
 
+
+
+const readMoreBtn = document.querySelector("#readMoreBtn");
+const moreText = document.querySelector("#moreText");
+
+if (readMoreBtn && moreText) {
+
+    readMoreBtn.addEventListener("click", () => {
+
+        const isHidden = moreText.classList.toggle("d-none");
+
+        readMoreBtn.textContent = isHidden ? "Read More" : "Show Less";
+
+        readMoreBtn.setAttribute("aria-expanded", !isHidden);
+
+    });
+
+}
+

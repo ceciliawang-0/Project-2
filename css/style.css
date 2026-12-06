@@ -464,3 +464,56 @@ body.dark-mode {
     color: var(--site-cream);
     text-decoration: none;
 }
+
+
+/* Detail Page */
+.detail-section {
+    padding: 64px 0 80px;
+}
+
+.detail-section h1 {
+    font-family: "Redaction", Georgia, serif;
+    font-size: 48px;
+    color: var(--site-blue);
+}
+
+.detail-intro,
+.detail-description {
+    font-family: Georgia, serif;
+    color: var(--site-blue);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.detail-layout {
+    margin-top: 32px;
+}
+
+.detail-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 32px;
+}
+
+.detail-section h2 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: bold;
+    color: var(--site-blue);
+    margin-bottom: 20px;
+}
+
+.detail-sidebar {
+    background-color: var(--site-beige);
+    border-radius: 8px;
+    padding: 28px;
+}
+
+.detail-sidebar p {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--site-blue);
+}

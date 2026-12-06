@@ -337,3 +337,86 @@ body {
     color: var(--site-blue);
     border: 1px solid var(--site-blue);
 }
+
+
+
+/* Dark Mode */
+
+/* Page background */
+body.dark-mode {
+    background-color: #151E33;
+    color: #FEFBF1;
+}
+
+/* Hero */
+.dark-mode .hero-section {
+    background-color: #151E33;
+}
+
+.dark-mode .hero-content h1,
+.dark-mode .hero-description {
+    color: #FEFBF1;
+}
+
+.dark-mode .hero-button {
+    background-color: #E8C66E;
+    color: #1F346F;
+}
+
+/* About the Exhibition */
+.dark-mode .about-section {
+    background-color: #223453;
+}
+
+.dark-mode .about-card {
+    background-color: #273A5B;
+}
+
+.dark-mode .about-heading h2,
+.dark-mode .about-card-text h3,
+.dark-mode .about-card-text p {
+    color: #FEFBF1;
+}
+
+/* Explore the Works */
+.dark-mode .artworks-section {
+    background-color: #151E33;
+}
+
+.dark-mode .artworks-section h2,
+.dark-mode .collection-description {
+    color: #FEFBF1;
+}
+
+/* Artwork Cards */
+.dark-mode .artwork-card {
+    background-color: #273A5B;
+    border-color: #50617A;
+}
+
+.dark-mode .artwork-card .card-title,
+.dark-mode .artwork-info,
+.dark-mode .artwork-description {
+    color: #FEFBF1;
+}
+
+/* Details Button */
+.dark-mode .details-button {
+    background-color: #E8C66E;
+    color: #1F346F;
+    border-color: #E8C66E;
+}
+
+/* Save Button */
+.dark-mode .save-button {
+    background-color: #273A5B;
+    color: #FEFBF1;
+    border-color: #FEFBF1;
+}
+
+/* Saved Button */
+.dark-mode .save-button.is-saved {
+    background-color: #E8C66E;
+    color: #1F346F;
+    border-color: #E8C66E;
+}

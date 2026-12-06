@@ -43,6 +43,7 @@ const artworkList = document.querySelector("#artworkList");
 artworkList.innerHTML = artworks.map(cardHTML).join("");
 
 
+
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
 
@@ -68,4 +69,20 @@ artworkList.addEventListener("click", (event) => {
     savedCount.textContent = savedIds.length;
 });
 
+
+
+
+const themeBtn = document.querySelector("#themeBtn");
+const page = document.documentElement;
+
+themeBtn.addEventListener("click", () => {
+    const goDark = page.getAttribute("data-bs-theme") !== "dark";
+
+    page.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+
+    document.body.classList.toggle("dark-mode");
+
+    themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
+    themeBtn.setAttribute("aria-pressed", goDark);
+});
 

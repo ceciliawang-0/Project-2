@@ -517,3 +517,41 @@ body.dark-mode {
     line-height: 1.6;
     color: var(--site-blue);
 }
+
+
+/* Frequently Asked Questions */
+.faq-section {
+    margin-top: 40px;
+}
+
+.faq-section h2 {
+    margin-bottom: 24px;
+}
+
+.faq-section .accordion-item {
+    background-color: var(--site-card);
+    border: 1px solid #D9D9D9;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.faq-section .accordion-header {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: var(--site-blue);
+    padding: 18px 20px;
+    cursor: pointer;
+}
+
+.faq-section .accordion-body {
+    padding: 0 20px 16px;
+}
+
+.faq-section .accordion-body p {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--site-blue);
+    margin-bottom: 0;
+}
+

@@ -659,3 +659,151 @@ body.dark-mode {
 .dark-mode .detail-fact p {
     color: #FEFBF1;
 }
+
+
+/* Contact Page */
+.contact-section {
+    background-color: var(--site-cream);
+    padding: 64px 0 100px;
+}
+
+.contact-section h1 {
+    font-family: "Redaction", Georgia, serif;
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--site-blue);
+    margin-bottom: 20px;
+}
+
+.contact-intro {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--site-blue);
+    margin-bottom: 36px;
+}
+
+
+/* Contact Form */
+.contact-form {
+    background-color: var(--site-card);
+    border: 1px solid #D9D9D9;
+    border-radius: 8px;
+    padding: 32px;
+    max-width: 860px;
+}
+
+.contact-form .form-field label {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: var(--site-blue);
+    margin-bottom: 8px;
+}
+
+.contact-form .form-control {
+    width: 100%;
+    padding: 12px;
+    background-color: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    border-radius: 4px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: var(--site-blue);
+}
+
+
+/* Character Counter */
+.character-count {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    color: var(--site-blue);
+    text-align: right;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+
+/* Contact Consent */
+.contact-consent {
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+
+.contact-consent .form-field {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact-consent .check {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+}
+
+.contact-form .contact-consent .form-field label {
+    display: inline;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    color: var(--site-blue);
+    margin-bottom: 0;
+}
+
+/* Send Button */
+.contact-submit {
+    background-color: var(--site-blue);
+    color: var(--site-cream);
+    padding: 12px 36px;
+    border: 1px solid var(--site-blue);
+    border-radius: 4px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* Contact Form Message */
+#contactMessage {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: var(--site-blue);
+    margin-top: 20px;
+}
+
+
+/* Contact Page Dark Mode */
+.dark-mode .contact-section {
+    background-color: #151E33;
+}
+
+.dark-mode .contact-section h1,
+.dark-mode .contact-intro {
+    color: #FEFBF1;
+}
+
+.dark-mode .contact-form {
+    background-color: #273A5B;
+    border-color: #50617A;
+}
+
+.dark-mode .contact-form .form-field label,
+.dark-mode .character-count,
+.dark-mode .contact-consent label,
+.dark-mode #contactMessage {
+    color: #FEFBF1;
+}
+
+
+.dark-mode .contact-form .form-control {
+    background-color: #151E33;
+    color: #FEFBF1;
+    border-color: #50617A;
+}
+
+.dark-mode .contact-submit {
+    background-color: #E8C66E;
+    color: #1F346F;
+    border-color: #E8C66E;
+}
+

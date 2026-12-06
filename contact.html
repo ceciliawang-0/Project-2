@@ -97,6 +97,111 @@
                     your visit, or your experience.
                 </p>
 
+
+                <!-- Contact Form -->
+                <form id="contactForm" class="contact-form">
+
+                    <div class="row g-4">
+
+                        <!-- First Name -->
+                        <div class="col-12 md:col-6">
+                            <div class="form-field">
+                                <label for="firstName">First Name</label>
+                                <input type="text"
+                                    class="form-control"
+                                    id="firstName"
+                                    name="firstName"
+                                    required>
+                            </div>
+                        </div>
+
+                        <!-- Last Name -->
+                        <div class="col-12 md:col-6">
+                            <div class="form-field">
+                                <label for="lastName">Last Name</label>
+                                <input type="text"
+                                    class="form-control"
+                                    id="lastName"
+                                    name="lastName"
+                                    required>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="col-12">
+                            <div class="form-field">
+                                <label for="email">Email</label>
+                                <input type="email"
+                                    class="form-control"
+                                    id="email"
+                                    name="email"
+                                    required>
+                            </div>
+                        </div>
+
+                        <!-- Topic -->
+                        <div class="col-12">
+                            <div class="form-field">
+                                <label for="topic">Topic</label>
+                                <select class="form-control"
+                                        id="topic"
+                                        name="topic"
+                                        required>
+                                    <option value="">Select a topic</option>
+                                    <option value="visit">Planning a Visit</option>
+                                    <option value="experience">Exhibition Experience</option>
+                                    <option value="accessibility">Accessibility</option>
+                                    <option value="other">Other Questions</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Message -->
+                        <div class="col-12">
+                            <div class="form-field">
+                                <label for="message">Message</label>
+                                <textarea class="form-control"
+                                        id="message"
+                                        name="message"
+                                        rows="5"
+                                        maxlength="500"
+                                        required></textarea>
+
+                                <p class="character-count">
+                                    <span id="charCount">0</span> / 500 characters
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Consent -->
+                   <div class="contact-consent">
+                        <div class="form-field">
+                            <input type="checkbox"
+                                class="check"
+                                id="consent"
+                                name="consent"
+                                required>
+
+                            <label for="consent">
+                                I agree to be contacted regarding my enquiry.
+                            </label>
+                        </div>
+                    </div>
+                    <!-- Send Button -->
+                    <button type="submit"
+                            class="btn-solid theme-primary contact-submit">
+                        Send
+                    </button>
+
+                    <p id="contactMessage"
+                    class="d-none"
+                    role="status"
+                    aria-live="polite"></p>
+
+                </form>
+
             </div>
         </section>
     </main>

@@ -40,6 +40,7 @@ function cardHTML(item) {
 
 const artworkList = document.querySelector("#artworkList");
 
+if (artworkList) {
 artworkList.innerHTML = artworks.map(cardHTML).join("");
 
 
@@ -68,6 +69,7 @@ artworkList.addEventListener("click", (event) => {
 
     savedCount.textContent = savedIds.length;
 });
+}
 
 
 

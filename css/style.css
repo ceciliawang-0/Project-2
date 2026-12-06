@@ -555,3 +555,38 @@ body.dark-mode {
     margin-bottom: 0;
 }
 
+
+/* Detail Page Dark Mode */
+.dark-mode .detail-section h1,
+.dark-mode .detail-section h2,
+.dark-mode .detail-section p {
+    color: #FEFBF1;
+}
+
+.dark-mode .detail-sidebar {
+    background-color: #273A5B;
+}
+
+
+/* FAQ Dark Mode */
+.dark-mode .faq-section .accordion-item {
+    background-color: #273A5B;
+    border-color: #50617A;
+}
+
+.dark-mode .faq-section .accordion-header {
+    background-color: #273A5B;
+    color: #FEFBF1;
+}
+
+.dark-mode .faq-section .accordion-body {
+    background-color: #273A5B;
+}
+
+.dark-mode .faq-section .accordion-body p {
+    color: #FEFBF1;
+}
+
+.dark-mode .faq-section .accordion-icon {
+    color: #FEFBF1;
+}

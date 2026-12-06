@@ -609,3 +609,53 @@ body.dark-mode {
     color: #1F346F;
     border-color: #E8C66E;
 }
+
+
+/* Exhibition Information */
+.detail-extra-title {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: var(--site-blue);
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+
+.detail-facts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.detail-fact {
+    background-color: var(--site-card);
+    border-radius: 4px;
+    padding: 16px;
+}
+
+.detail-fact h4 {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--site-blue);
+}
+
+.detail-fact p {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    color: var(--site-blue);
+    margin-bottom: 0;
+}
+
+
+.dark-mode .detail-extra-title {
+    color: #FEFBF1;
+}
+
+.dark-mode .detail-fact {
+    background-color: #151E33;
+}
+
+.dark-mode .detail-fact h4,
+.dark-mode .detail-fact p {
+    color: #FEFBF1;
+}

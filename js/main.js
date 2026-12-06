@@ -107,3 +107,30 @@ if (readMoreBtn && moreText) {
 
 }
 
+
+const messageInput = document.querySelector("#message");
+const charCount = document.querySelector("#charCount");
+
+if (messageInput && charCount) {
+
+    messageInput.addEventListener("input", () => {
+        charCount.textContent = messageInput.value.length;
+    });
+
+}
+
+const contactForm = document.querySelector("#contactForm");
+const contactMessage = document.querySelector("#contactMessage");
+const firstName = document.querySelector("#firstName");
+
+if (contactForm && contactMessage && firstName) {
+
+    contactForm.addEventListener("submit", (event) => {
+
+        event.preventDefault();
+
+        contactMessage.textContent = `Thank you, ${firstName.value}! Your enquiry is complete.`;
+
+    });
+
+}

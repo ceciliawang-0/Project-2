@@ -60,7 +60,7 @@ const artworks = [
         year: 1889,
         medium: "Oil on canvas",
         description: "Golden wheat fields and tall cypress trees stand beneath a sky filled with swirling clouds.",
-        image: "images/wheat-field.jpg"
+        image: "images/wheat-field.jpeg"
     },
     {
         id: 8,

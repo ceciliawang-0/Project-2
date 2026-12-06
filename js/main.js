@@ -1,0 +1,71 @@
+function cardHTML(item) {
+    return `
+        <div class="col-12 md:col-6 lg:col-4">
+            <article class="card h-100 artwork-card">
+
+                <img src="${item.image}"
+                     class="card-img-top artwork-image"
+                     alt="${item.title} by Vincent van Gogh">
+
+                <div class="card-body d-flex flex-column">
+
+                    <h3 class="card-title">${item.title}</h3>
+
+                    <p class="artwork-info">
+                        ${item.year} · ${item.category}
+                    </p>
+
+                    <p class="artwork-description">
+                        ${item.description}
+                    </p>
+
+                    <div class="artwork-buttons">
+                        <a href="detail.html" class="details-button">
+                            Details
+                        </a>
+
+                        <button type="button"
+                                class="save-button save-btn"
+                                data-id="${item.id}"
+                                aria-pressed="false">
+                            Save
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+        </div>
+    `;
+}
+
+const artworkList = document.querySelector("#artworkList");
+
+artworkList.innerHTML = artworks.map(cardHTML).join("");
+
+
+const savedIds = [];
+const savedCount = document.querySelector("#savedCount");
+
+artworkList.addEventListener("click", (event) => {
+    const btn = event.target.closest(".save-btn");
+
+    if (!btn) {
+        return;
+    }
+
+    const id = Number(btn.dataset.id);
+    const isSaved = btn.classList.toggle("is-saved");
+
+    btn.textContent = isSaved ? "Saved" : "Save";
+    btn.setAttribute("aria-pressed", isSaved);
+
+    if (isSaved) {
+        savedIds.push(id);
+    } else {
+        savedIds.splice(savedIds.indexOf(id), 1);
+    }
+
+    savedCount.textContent = savedIds.length;
+});
+
+

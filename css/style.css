@@ -807,3 +807,179 @@ body.dark-mode {
     border-color: #E8C66E;
 }
 
+@media (max-width: 1023px) {
+
+    .site-navbar {
+        min-height: 76px;
+    }
+
+    .site-navbar .site-container {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .site-brand {
+        font-size: 21px;
+        margin-right: 0;
+    }
+
+    /* Drawer Menu */
+    .site-navbar .drawer {
+        background-color: var(--site-blue);
+        color: var(--site-cream);
+    }
+
+    .site-nav-body {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 32px;
+        padding: 24px;
+    }
+
+    .site-navbar .navbar-nav {
+        gap: 16px;
+    }
+
+    .nav-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .theme-button {
+        padding: 0;
+    }
+
+}
+
+@media (max-width: 1199px) {
+
+    /* Detail Page */
+    .detail-facts {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* About Section */
+@media (max-width: 1023px) {
+
+    .about-section {
+        padding: 32px 0;
+    }
+
+    .about-heading {
+        gap: 16px;
+        margin-bottom: 24px;
+    }
+
+    .about-heading h2 {
+        font-size: 18px;
+    }
+
+    .about-cards {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .about-card {
+        min-height: 126px;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .about-accent {
+        height: 86px;
+    }
+
+    .about-card-text h3 {
+        font-size: 21px;
+        margin-bottom: 8px;
+    }
+
+    .about-card-text p {
+        font-size: 15px;
+    }
+
+}
+
+/* Hero Section */
+@media (max-width: 1023px) {
+
+    .hero-section {
+        padding-top: 20px;
+        padding-bottom: 40px;
+    }
+
+    .hero-content {
+        padding-left: 0;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+        margin-bottom: 16px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+    }
+
+    .hero-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 12px 20px;
+        font-size: 16px;
+    }
+
+}
+
+/* Hero Image */
+@media (max-width: 767px) {
+
+    .hero-image {
+        height: 212px;
+    }
+
+}
+
+/* Artwork Gallery */
+
+@media (max-width: 1023px) {
+
+    .artworks-section {
+        padding-top: 44px;
+        padding-bottom: 44px;
+    }
+
+    .artworks-section h2 {
+        font-size: 32px;
+        margin-bottom: 12px;
+    }
+
+    .collection-label {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    .collection-description {
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 24px;
+    }
+
+    .artwork-card .card-title {
+        font-size: 21px;
+    }
+
+    .artwork-card .artwork-image {
+        height: 210px;
+    }
+
+    .artwork-description {
+        line-height: 1.5;
+    }
+
+}

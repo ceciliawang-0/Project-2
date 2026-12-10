@@ -853,11 +853,37 @@ body.dark-mode {
 
 }
 
-@media (max-width: 1199px) {
+/* Responsive Footer */
+@media (max-width: 1023px) {
+    .site-footer {
+        padding: 28px 0;
+    }
 
-    /* Detail Page */
-    .detail-facts {
-        grid-template-columns: 1fr;
+    .site-footer .footer-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        text-align: center;
+    }
+
+    .footer-brand {
+        font-size: 21px;
+    }
+
+    .footer-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+
+    .footer-links a {
+        font-size: 16px;
+    }
+
+    .footer-copyright {
+        order: 1;
+        font-size: 14px;
     }
 }
 
@@ -980,6 +1006,88 @@ body.dark-mode {
 
     .artwork-description {
         line-height: 1.5;
+    }
+
+}
+
+/* Detail Sidebar */
+@media (max-width: 1199px) {
+
+    .detail-facts {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Detail Page */
+@media (max-width: 1023px) {
+
+    .detail-section {
+        padding: 32px 0 44px;
+    }
+
+    .detail-section h1 {
+        font-size: 36px;
+        margin-bottom: 16px;
+    }
+
+    .detail-intro,
+    .detail-description {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .detail-layout {
+        margin-top: 16px;
+    }
+
+    .detail-image {
+        margin-bottom: 24px;
+    }
+
+    .detail-section h2 {
+        font-size: 22px;
+        margin-bottom: 16px;
+    }
+
+    .detail-sidebar {
+        padding: 20px;
+    }
+
+    .detail-extra-title {
+        font-size: 19px;
+        margin-top: 24px;
+    }
+
+    .detail-fact {
+        padding: 14px;
+    }
+
+}
+
+/* Mobile Detail Page */
+@media (max-width: 767px) {
+
+    .read-more-button {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .faq-section {
+        margin-top: 32px;
+    }
+
+    .faq-section .accordion-header {
+        font-size: 16px;
+        padding: 16px;
+    }
+
+    .faq-section .accordion-body {
+        padding: 0 16px 16px;
+    }
+
+    .faq-section .accordion-body p {
+        font-size: 15px;
     }
 
 }
